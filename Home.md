@@ -10,4 +10,4 @@ Website per libri e varie pubblicazioni
 [www.pontecorboli.com](http://www.pontecorboli.com)
 
 Website Riviste
-[www.pontecorbolipress.com] (https://www.pontecorbolipress.com)
+[www.pontecorbolipress.com](https://www.pontecorbolipress.com)
