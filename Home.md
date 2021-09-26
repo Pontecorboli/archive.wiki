@@ -7,7 +7,7 @@ Il Fondo Archivio Enrico e Angelo Pontecorboli nasce per conservare e archiviare
 
 
 Website per libri e varie pubblicazioni
-[www.pontecorboli.com](www.pontecorboli.com)
+[www.pontecorboli.com](http://www.pontecorboli.com)
 
 Website Riviste 
-www.pontecorbolipress.com
+[www.pontecorbolipress.com] (https://www.pontecorbolipress.com)
